@@ -1,0 +1,40 @@
+{
+    "name": "emailer",
+    "version": "1.0.0",
+    "description": "Send emails from Node.js — Evelent Mailer (EMailer)",
+    "main": "lib/emailer.js",
+    "types": "lib/emailer.d.ts",
+    "scripts": {
+        "format": "prettier --write \"**/*.{js,json,md,d.ts}\"",
+        "format:check": "prettier --check \"**/*.{js,json,md,d.ts}\"",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/evelent-core/EvelentMailer.git"
+    },
+    "keywords": [
+        "email",
+        "smtp",
+        "mailer",
+        "emailer",
+        "evelent",
+        "typescript"
+    ],
+    "author": "Evelent",
+    "bugs": {
+        "url": "https://github.com/evelent-core/EvelentMailer/issues"
+    },
+    "homepage": "https://github.com/evelent-core/EvelentMailer#readme",
+    "devDependencies": {
+        "@types/node": "^22.10.0",
+        "eslint": "10.5.0",
+        "eslint-config-prettier": "10.1.8",
+        "globals": "17.6.0",
+        "prettier": "3.8.4"
+    },
+    "engines": {
+        "node": ">=6.0.0"
+    }
+}
